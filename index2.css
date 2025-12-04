@@ -1,0 +1,96 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+.contents {
+    padding: 20px;
+}
+
+
+.book-card {
+    background-color: black;
+    border-radius: 20px;
+    margin: 20px;
+    display: flex;
+    padding: 0;          
+    overflow: hidden;    
+}
+
+
+.book-card:first-of-type {
+    background-color: white;
+}
+
+.book-card:first-of-type .card-title,
+.book-card:first-of-type .card-desc,
+.book-card:first-of-type {
+    color: black;
+}
+
+.book-card:first-of-type .btn {
+    background-color: rgb(0, 140, 255);
+}
+
+
+.card-img img {
+    width: 180px;              
+    height: 100%;              
+    object-fit: cover;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    display: block;            
+}
+
+
+.btn {
+    background-color: rgb(76, 175, 255);
+    color: white;
+    padding: 12px 0;
+    width: 140px;            
+    text-align: center;       
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+
+.heading {
+    color: white;
+    font-size: 50px;
+    text-align: center;
+}
+
+.heading-2 {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+.text {
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.card-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.card-desc {
+    font-size: 20px;
+    color: white;
+}
